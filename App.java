@@ -4,6 +4,7 @@ public class App {
         while (true) {
             Thread.sleep(5000);
             System.out.println("Hello from Java CI/CD Pipeline!");
+            System.out.println(4+5);
         }
     }
 }
